@@ -20,9 +20,15 @@ Brennan
 - Working with Nurse AI state machine integration - 4 hours
 
 To Do For next Week
+
 Leon - Basic Nurse Sprite, Work with Adam on 2D lighting, Work with Tanner
+
 Antoni - Hiding Mechanic, Breaker System
+
 Brennan - Nurse FOV reaction, State Machine, Getting the Door mechanic to work with AI
+
 Tanner - Work with Brennan on above
+
 Adam - Lighting for Mapping, Intractables Lighting, FOV detection and signal
+
 Chrys - Finish mini-monster A for 4.11, Mini-monster A sprite, Start mini-monster B
