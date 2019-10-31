@@ -63,7 +63,7 @@ Demonstration plan of attack for AI
 
           -> Mini monsters attract nurses
 
--> flavoring elements still to be implemented
+ -> flavoring elements still to be implemented
 
  -> Sprites, Sound effects, assets
 
