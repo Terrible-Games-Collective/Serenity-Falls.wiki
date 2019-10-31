@@ -34,28 +34,51 @@ Chrys
 Did Build work at meeting
 
 Demonstration plan of attack for AI
+
 -> A* chase
+
   ->Decision tree - for AI interactions with environment
+
     -> Determinations of states based on the number of keys remaining
+
       -> Keys remaining = 3
+
         -> Breaker on - turn off
+
         -> stalk player
+
       -> Keys remaining = 2
+
         -> Breaker on - turn off
+
         -> Block x number of doors - x = keys in players inventory
+
       -> Keys remaining = 1
+
         -> Breaker on - turn off
+
         -> Block x number of doors - x = keys in players inventory
+
         -> Spawn x number of mini monster in spawn locations near player
+
           -> Mini monsters attract nurses
+
 -> flavoring elements still to be implemented
+
  -> Sprites, Sound effects, assets
+
  -> Modifications to AI behavior to be done once playable alpha implementation in available
 
+
 Whats currently in the Game
+
 -> Patrol AI - nurses
+
 -> opening and closing doors and hiding
+
 -> Keys implemented
+
 -> State machine functionality -> framework in place
+
 -> Mapdesign / asset layout
          
