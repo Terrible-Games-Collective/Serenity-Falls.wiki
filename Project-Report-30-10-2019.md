@@ -37,7 +37,7 @@ Demonstration plan of attack for AI
 
 -> A* chase
 
-  ->Decision tree - for AI interactions with environment
+  -> Decision tree - for AI interactions with environment
 
     -> Determinations of states based on the number of keys remaining
 
