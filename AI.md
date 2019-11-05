@@ -1,4 +1,5 @@
 # Monster 
+** PLEASE NOTE: THIS BUILD OF THE GAME WILL NOT STUN THE MONSTER, IT IS PURELY TO SEE.**
 
 ## Monster Brain
 The Monster brain is the macro AI of the Monster. The Monster brain knows everything about the game and slowly feeds information to the Monster AI as needed. This helps keep a balance within the game. giving the player a feel of the monster getting smarter.
@@ -14,7 +15,7 @@ Each room will contain information regarding the room.
 - The room will also keep track of adjacent rooms via a list.
 
 ## Sectors
-The map is split up into multiple sectors. Each sector contains rooms. 
+The map is split up into multiple sectors. Each sector will contain multiple rooms. Every sector except the ward will contain a key. Every sector will also contain a patrolling nurse. The hallways in the sector will also have multiple transform points. 
 
 ## States
 
