@@ -1,9 +1,9 @@
-# Monster AI
+# Monster 
 
 ## Monster Brain
 The Monster brain is the macro AI of the Monster. The Monster brain knows everything about the game and slowly feeds information to the Monster AI as needed. This helps keep a balance within the game. giving the player a feel of the monster getting smarter.
 
-## Monster AI
+## MonsterAI
 
 ## Rooms
 Each room will contain information regarding the room. 
