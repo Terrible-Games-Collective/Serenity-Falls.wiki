@@ -24,3 +24,14 @@ The monster is specifically focused on finding the player to kill them. It will 
 
 ### Trap State
 Each time it enters the trap mode, the macro AI will pop out a random sector in which the Monster AI will choose a random room to go and block doors as well as spawning 1 of each type of mini-monster per sector if they haven't been triggered it yet. When the corner girl is triggered, it will jumpscare the player and then put the monster into the search state immediately to go and search for the player. When the clown is triggered, it will jumpscare the player and notify the sectors nurse that you are in a room, and start pathfinding to that room. 
+
+## Nurses
+
+### Patrol State
+The Patrol state is the nurse's default state. It will simply patrol the patrol points in its sector in a specified order.
+
+### Chase State
+Only triggered when the player enters the nurse's line of sight. If the player breaks the line of sight, it will investigate where the player was last spotted. This avoids the player clipping around a wall and breaking the line of sight immediately. 
+
+### Investigate state
+It is called when a clown is triggered or the player breaks the line of sight. It goes to patrol points in the room the player was last seen in. 
