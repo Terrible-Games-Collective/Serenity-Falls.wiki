@@ -1,5 +1,5 @@
 # Monster 
-** PLEASE NOTE: THIS BUILD OF THE GAME WILL NOT STUN THE MONSTER, IT IS PURELY TO SEE.**
+** PLEASE NOTE: THIS BUILD OF THE GAME WILL NOT STUN THE MONSTER, IT IS PURELY TO SEE. THIS IS DUE TO THE FACT THAT IT IS TOO EASY TO DEFEND YOURSELF FROM THE MONSTER BY SIMPLY SPINNING YOUR MOUSE IN A CIRCLE. WE THINK HIDING/ESCAPING THE MONSTER IS ALOT MORE INTERESTING AND FUN.**
 
 ## Monster Brain
 The Monster brain is the macro AI of the Monster. The Monster brain knows everything about the game and slowly feeds information to the Monster AI as needed. This helps keep a balance within the game. giving the player a feel of the monster getting smarter.
